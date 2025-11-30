@@ -7,8 +7,8 @@ It retrieves relevant text chunks and generates answers with **source page numbe
 ## Deliverables
 1. RAG pipeline (`app/indexer.py`, `app/llm_client.py`, `app/pdf_utils.py`)  
 2. API endpoint (`app/main.py`)  
-3. PDF ingestion script / notebook (`scripts/ingest_pdf.py`, `notebooks/pdf_ingestion.ipynb`)  
-4. README (this file)  
+ 
+3. README (this file)  
 
 ## Installation
 ```bash
